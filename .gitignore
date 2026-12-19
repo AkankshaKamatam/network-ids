@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Real captures can contain private data. Only made-up samples are committed.
+*.pcap
+*.pcapng
+!samples/*.pcap
+
+.env
